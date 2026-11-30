@@ -33,9 +33,9 @@
     "vue-router": "5.4.0"
   },
   "devDependencies": {
-    "@frsource/eslint-config": "1.86.6",
+    "@frsource/eslint-config": "1.86.7",
     "@frsource/frs-replace": "5.1.159",
-    "@frsource/prettier-config": "1.48.3",
+    "@frsource/prettier-config": "1.48.4",
     "@iconify-json/carbon": "1.2.30",
     "@intlify/unplugin-vue-i18n": "11.2.8",
     "@shikijs/markdown-exit": "4.5.0",
