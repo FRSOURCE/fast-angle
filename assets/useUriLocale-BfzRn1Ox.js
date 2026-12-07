@@ -1,0 +1,1 @@
+import{c as e}from"./app-B3AKTdYz.js";import{a as t}from"./runtime-core.esm-bundler-h4BRLn0j.js";function n(){let n=e();return t(()=>n.path.split(`/`)[1])}export{n as t};
