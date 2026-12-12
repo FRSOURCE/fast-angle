@@ -2,7 +2,7 @@
   "name": "@frsource/fast-angle-android",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@11.28.13+sha512.d5caa9cdcd6067ac2902f9f44daa00b1288a73babf1e98f4f375b3a7583b1894b4d49f7527da8f5e1530198bb10e03adba321a1f015429dc2946ce8a7a9a8c65",
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73",
   "scripts": {
     "build": "bubblewrap build",
     "new-version": "bubblewrap update",
@@ -10,6 +10,6 @@
     "release": "bubblewrap play publish"
   },
   "devDependencies": {
-    "@bubblewrap/cli": "1.27.0"
+    "@bubblewrap/cli": "1.28.1"
   }
 }
