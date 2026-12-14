@@ -33,7 +33,7 @@
     "vue-router": "5.4.0"
   },
   "devDependencies": {
-    "@frsource/eslint-config": "1.86.7",
+    "@frsource/eslint-config": "1.86.8",
     "@frsource/frs-replace": "5.1.163",
     "@frsource/prettier-config": "1.48.4",
     "@iconify-json/carbon": "1.2.30",
