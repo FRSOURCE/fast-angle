@@ -28,13 +28,13 @@
     "lodash-es": "4.18.1",
     "panzoom": "9.4.4",
     "svg-pan-zoom": "3.6.2",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-i18n": "11.4.25",
     "vue-router": "5.4.0"
   },
   "devDependencies": {
     "@frsource/eslint-config": "1.86.8",
-    "@frsource/frs-replace": "5.1.163",
+    "@frsource/frs-replace": "5.1.167",
     "@frsource/prettier-config": "1.48.4",
     "@iconify-json/carbon": "1.2.30",
     "@intlify/unplugin-vue-i18n": "11.2.9",
