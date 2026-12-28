@@ -34,10 +34,10 @@
   },
   "devDependencies": {
     "@frsource/eslint-config": "1.86.8",
-    "@frsource/frs-replace": "5.1.167",
+    "@frsource/frs-replace": "5.1.169",
     "@frsource/prettier-config": "1.48.4",
     "@iconify-json/carbon": "1.2.30",
-    "@intlify/unplugin-vue-i18n": "11.2.9",
+    "@intlify/unplugin-vue-i18n": "11.2.10",
     "@shikijs/markdown-exit": "4.5.0",
     "@types/color-hash": "2.0.0",
     "@types/lodash-es": "4.17.12",
