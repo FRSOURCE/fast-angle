@@ -57,8 +57,8 @@ android {
         applicationId "org.frsource.www.fast_angle.twa"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 113
-        versionName "113"
+        versionCode 114
+        versionName "114"
 
         // The name for the application
         resValue "string", "appName", twaManifest.name
